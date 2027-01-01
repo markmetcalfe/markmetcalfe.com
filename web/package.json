@@ -41,7 +41,7 @@
     "@types/geojson": "^7946.0.16",
     "@types/spotify-api": "^0.0.26",
     "@types/three": "^0.185.0",
-    "mapshaper": "^0.7.45",
+    "mapshaper": "^0.8.0",
     "sass": "^1.86.0",
     "stylelint": "^17.0.0",
     "stylelint-config-recommended-scss": "^17.0.0",
