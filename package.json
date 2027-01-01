@@ -15,9 +15,9 @@
     "chromatic": "chromatic --playwright --exit-zero-on-changes"
   },
   "devDependencies": {
-    "@chromatic-com/playwright": "^0.14.0",
+    "@chromatic-com/playwright": "^1.0.0",
     "@playwright/test": "^1.52.0",
-    "chromatic": "^18.0.0",
+    "chromatic": "^19.0.0",
     "husky": "^9.1.7",
     "lint-staged": "^17.0.0",
     "oxfmt": "^0.63.0",
